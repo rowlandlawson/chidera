@@ -201,7 +201,7 @@ export default function HeroSection() {
 
   const openWhatsApp = () => {
     const message = encodeURIComponent("Hello Chidera, I saw your website and I'm interested in discussing a property. Could we schedule a call?")
-    const url = `https://wa.me/2348163641652?text=${message}`
+    const url = `https://wa.me/2348163642652?text=${message}`
     window.open(url, '_blank')
   }
 
@@ -236,12 +236,11 @@ export default function HeroSection() {
       {/* Main Content */}
       <div className="relative z-30 text-center px-4 sm:px-6 max-w-4xl mx-auto" style={{ perspective: '1000px' }}>
         {/* Main Title */}
-        <h1 className="hero-text-main text-5xl sm:text-6xl md:text-4xl lg:text-8xl font-serif font-bold text-white mb-2 sm:mb-4" style={{ transformStyle: 'preserve-3d' }}>
+        <h1 className="hero-text-main text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white mb-2 sm:mb-4" style={{ transformStyle: 'preserve-3d' }}>
           Chidera
         </h1>
 
-        {/* Subtitle */}
-        <h2 className="hero-text-estates text-3xl sm:text-4xl md:text-4xl lg:text-6xl font-serif font-bold text-accent mb-6 sm:mb-8">
+        <h2 className="hero-text-estates text-2xl sm:text-3xl md:text-3xl lg:text-4xl font-serif font-bold text-accent mb-6 sm:mb-8">
           Estates.
         </h2>
 
@@ -252,23 +251,23 @@ export default function HeroSection() {
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <button
-            onClick={openWhatsApp}
-            className="hero-text-buttons bg-accent text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:bg-accent/90 transition-colors flex items-center justify-center gap-2 group"
-          >
-            <MessageCircle className="size-5" />
-            <span>WhatsApp Consultation</span>
-            <ChevronRight className="size-5 group-hover:translate-x-1 transition-transform" />
-          </button>
+        <div className="flex flex-col sm:flex-row gap-3 justify-center">
+  <button
+    onClick={openWhatsApp}
+    className="hero-text-buttons bg-accent text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm font-semibold hover:bg-accent/90 transition-colors flex items-center justify-center gap-1.5 group"
+  >
+    <MessageCircle className="size-3.5" />
+    <span>WhatsApp Consultation</span>
+    <ChevronRight className="size-3.5 group-hover:translate-x-1 transition-transform" />
+  </button>
 
-          <button
-            onClick={scrollToProperties}
-            className="hero-text-buttons bg-transparent border-2 border-white/30 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full text-base sm:text-lg font-semibold hover:bg-white/10 transition-colors"
-          >
-            View Properties
-          </button>
-        </div>
+  <button
+    onClick={scrollToProperties}
+    className="hero-text-buttons bg-transparent border border-white/30 text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm font-semibold hover:bg-white/10 transition-colors"
+  >
+    View Properties
+  </button>
+</div>
       </div>
     </section>
   )

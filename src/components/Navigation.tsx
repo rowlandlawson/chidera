@@ -117,7 +117,7 @@ export default function Navigation() {
 
   const openWhatsApp = () => {
     const message = encodeURIComponent("Hi Chidera, I'd like to schedule a property consultation.")
-    window.open(`https://wa.me/+2348163641652?text=${message}`, '_blank')
+    window.open(`https://wa.me/08163642652?text=${message}`, '_blank')
   }
 
   return (
@@ -127,12 +127,11 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-14 sm:h-16 md:h-20">
             {/* Logo - Left Side */}
             <Link href="/" className="flex items-center gap-2 min-w-0 flex-shrink">
-              <div className={`size-8 sm:size-9 md:size-10 rounded-full flex items-center justify-center flex-shrink-0 ${scrolled ? 'bg-primary' : 'bg-white/20 backdrop-blur-sm'}`}>
+              <div className={`size-8 sm:size-9 md:size-10 rounded-full flex items-center justify-center flex-shrink-0 md:hidden ${scrolled ? 'bg-primary' : 'bg-white/20 backdrop-blur-sm'}`}>
                 <span className="text-white font-serif font-bold text-xs sm:text-sm">CE</span>
               </div>
               <div className="hidden sm:block min-w-0">
                 <h1 className={`text-base md:text-lg font-serif font-bold truncate ${scrolled ? 'text-primary' : 'text-white'}`}>Chidera Estates</h1>
-                <p className={`text-[10px] ${scrolled ? 'text-text/60' : 'text-white/70'}`}>Real Estate</p>
               </div>
             </Link>
 

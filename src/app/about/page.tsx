@@ -212,7 +212,7 @@ export default function AboutPage() {
               Start Consultation
             </a>
             <a 
-              href="https://wa.me/2341234567890" 
+              href="https://wa.me/2348163642652" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white/10 transition-colors inline-block"
