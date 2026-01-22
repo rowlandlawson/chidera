@@ -117,7 +117,7 @@ export default function Navigation() {
 
   const openWhatsApp = () => {
     const message = encodeURIComponent("Hi Chidera, I'd like to schedule a property consultation.")
-    window.open(`https://wa.me/2348163641652?text=${message}`, '_blank')
+    window.open(`https://wa.me/+2348163641652?text=${message}`, '_blank')
   }
 
   return (
