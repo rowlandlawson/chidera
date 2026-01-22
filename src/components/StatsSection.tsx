@@ -87,7 +87,7 @@ export default function StatsSection() {
             return (
               <div
                 key={stat.id}
-                ref={el => statRefs.current[index] = el}
+                ref={el => { statRefs.current[index] = el }}
                 className="stat-card bg-background rounded-2xl p-6 sm:p-8 text-center border border-light hover:border-accent/30 transition-all duration-300 hover:shadow-xl"
               >
                 {/* Icon */}
